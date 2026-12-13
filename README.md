@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 <!--
-**setiawanarioke2511-create/setiawanarioke2511-create** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**setiawanarioke2511-create/setiawanarioke2511-create.oi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
 
